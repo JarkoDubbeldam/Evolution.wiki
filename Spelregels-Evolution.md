@@ -11,7 +11,7 @@ Hier komen de spelregels te staan voor hoe je evolution speelt
 * 180 food tokens  
 * 6 food token bags  
 
-#Set up
+# Set up
 
 Each player gets one species board, with wooden markers on pace 1 of the body size and population tracks  
 The watering hole goes in the center of the table  
