@@ -11,4 +11,9 @@
 - Amount of food eaten  
 - Up to three traits  
 
+**First player marker**  
+- Linked to a player who may start this turn  
+
+**Food bag**  
+- Counter of amount of food eaten so far
 
