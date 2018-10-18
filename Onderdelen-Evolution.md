@@ -17,3 +17,9 @@
 **Food bag**  
 - Counter of amount of food eaten so far
 
+**Speler**
+- Kaarten  
+- Species  
+- First player marker?  
+- Food bag 
+
