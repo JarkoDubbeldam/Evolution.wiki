@@ -1,11 +1,11 @@
-**Contains**
--Watering hole
--Spelers
--Species
--Deck
+**Contains**  
+-Watering hole  
+-Spelers  
+-Species  
+-Deck  
 
-**Eigen interactie**
--Spelervolgorde
+**Eigen interactie**  
+-Spelervolgorde  
 
-**Interacts with**  
+**Interacts with**    
   
