@@ -3,7 +3,7 @@
 -- 17 carnivoorkaarten  
 -- 7 kaarten van iedere andere trait  
 
-**Componenten**   
+**Eigen interactie**   
 - Kan geschud worden  
 - Kan bijgevuld worden  
 - Hoeveelheid kaarten nog over in het deck
