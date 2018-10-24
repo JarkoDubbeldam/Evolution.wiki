@@ -1,7 +1,7 @@
 **Contains**  
 - Aan het begin van het spel is de aflegstapel leeg  
 
-**Componenten**  
+**Eigen interactie**  
 - Hoeveelheid kaarten in de aflegstapel  
 
 **Interacts with**
