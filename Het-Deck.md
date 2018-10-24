@@ -6,6 +6,7 @@
 **Componenten**   
 - Kan geschud worden  
 - Kan bijgevuld worden  
+- Hoeveelheid kaarten nog over in het deck
 
 **Interacts with**  
 - Geeft een speler de bovenste kaart
