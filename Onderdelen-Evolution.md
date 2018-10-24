@@ -26,6 +26,7 @@
 - Amount of food eaten  
 - t/m drie kaarten  
 - Is het een carnivoor?
+- Buren
 
 **First player marker**  
 - Linked to a player who may start this turn  
