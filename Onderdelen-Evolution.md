@@ -1,6 +1,18 @@
+**Tafel**  
+- Watering hole  
+- Spelers  
+- Species  
+- Deck  
+
+**Deck**  
+- Nog niet getrokken kaarten  
+
 **Kaarten**  
 - Een trait  
 - Een voedselwaarde  
+
+**Trait**
+- Functioneel iets  
   
 **Watering hole**  
 - Een hoeveelheid voedsel  
@@ -9,7 +21,8 @@
 - Population  
 - Size  
 - Amount of food eaten  
-- Up to three traits  
+- t/m drie kaarten  
+- Is het een carnivoor?
 
 **First player marker**  
 - Linked to a player who may start this turn  
@@ -20,6 +33,6 @@
 **Speler**
 - Kaarten  
 - Species  
-- First player marker?  
+- First player marker  
 - Food bag 
 
