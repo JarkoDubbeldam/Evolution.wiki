@@ -7,6 +7,9 @@
 **Deck**  
 - Nog niet getrokken kaarten  
 
+**Aflegstapel**
+- Afgelegde kaarten  
+
 **Kaarten**  
 - Een trait  
 - Een voedselwaarde  
