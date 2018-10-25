@@ -16,7 +16,10 @@
 
 **Trait**
 - Functioneel iets  
-  
+
+### De voedselvoorraad
+- Een hoeveelheid voedsel  
+
 **Watering hole**  
 - Een hoeveelheid voedsel  
 
