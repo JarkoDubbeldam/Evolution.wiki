@@ -1,29 +1,29 @@
-**Tafel**  
+### Tafel
 - Watering hole  
 - Spelers  
 - Species  
 - Deck  
 
-**Deck**  
+### Deck  
 - Nog niet getrokken kaarten  
 
-**Aflegstapel**
+### Aflegstapel  
 - Afgelegde kaarten  
 
-**Kaarten**  
+### Kaarten  
 - Een trait  
 - Een voedselwaarde  
 
-**Trait**
+### Trait
 - Functioneel iets  
 
 ### De voedselvoorraad
 - Een hoeveelheid voedsel  
 
-**Watering hole**  
+### Watering hole  
 - Een hoeveelheid voedsel  
 
-**Species**  
+### Species  
 - Population  
 - Size  
 - Amount of food eaten  
@@ -31,13 +31,13 @@
 - Is het een carnivoor?
 - Buren
 
-**First player marker**  
+### First player marker  
 - Linked to a player who may start this turn  
 
-**Food bag**  
+### Food bag  
 - Counter of amount of food eaten so far
 
-**Speler**
+### Speler  
 - Kaarten  
 - Species  
 - First player marker  
