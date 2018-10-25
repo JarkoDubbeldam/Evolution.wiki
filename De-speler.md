@@ -12,3 +12,4 @@
 - Legt kaart bij watering hole
 - Legt kaart bij species 
 - Maakt meer of minder species
+- Is als eerste aan de beurt als hij de first player marker heeft
