@@ -6,3 +6,4 @@
 
 **Interacts with**
 - Er kunnen kaarten op de aflegstapel gelegd worden
+- Kaarten kunnen terug naar het deck
