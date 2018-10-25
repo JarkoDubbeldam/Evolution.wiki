@@ -9,6 +9,8 @@
 ### Eigen interactie
 - Population kan opgehoogd worden
 - Size kan opgehoogd worden
+- Populatie kan verlaagd worden
+- Kan uitsterven
 
 ### Interacts with
 - Other player species
