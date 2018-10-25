@@ -13,7 +13,7 @@
 - Kan uitsterven
 
 ### Interacts with
-- Other player species
+- Other player species (haalt er eten vandaan) 
 - Eigen species (traits)
 - Kan food uit de watering hole halen
 - Stopt eten in de food bag
